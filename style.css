@@ -1,0 +1,44 @@
+body{
+    background-color: #360221;
+}
+
+.parent{
+   padding-top: 95px;
+}
+
+h1{
+   color: antiquewhite;
+}
+.um{
+    display: grid;
+    grid-template-columns: 2fr 0fr 3fr;
+    grid-template-rows: 2fr 10fr 2fr;
+    grid-column-gap: 19px;
+    grid-row-gap: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.dois{
+    display: grid;
+    grid-template-columns: 3fr 0fr 3fr;
+    grid-template-rows: 2fr 10fr 2fr;
+    grid-column-gap: 19px;
+    grid-row-gap: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 22px;
+}
+
+.div1{
+    width: 545px;
+    height: 314px;
+    flex-shrink:22px;
+}
+.div2{
+    width: 545px;
+    height: 314px;
+    flex-shrink: 0;
+}
